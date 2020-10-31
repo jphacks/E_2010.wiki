@@ -59,7 +59,7 @@ Public information about a user.
 |`/signup`|POST|`{email: string, password: string}`||registeration|
 
 ## User
-+ **POST** `/user/create`: User registration.
++ **POST** `/user/register`: User registration.
 
 |params|type|
 |:--|:--- |
