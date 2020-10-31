@@ -1,18 +1,18 @@
-## API設計
+# API設計
 
-### Authentication
-|url|METHOD|params|description|
-|:---|:---|:---|:---|
-|`/login` |GET|`{userid: string, password: string}`|ログイン|
-|`/logout`|GET|`{userid: string}`|ログアウト|
-|`/signup`|POST|`{userid: string, password: string}`|登録|
+## Authentication
+|url|METHOD|params|return|description|
+|:---|:---|:---|:---|:---|
+|`/login` |GET|`{email: string, password: string}`|`{user-id: string}`|ログイン|
+|`/logout`|GET|`{email: string}`||ログアウト|
+|`/signup`|POST|`{email: string, password: string}`||登録|
 
-### User
+## User
 + **POST** `/user/create`: User registration.
 
 |params|type|
 |:--|:--- |
-|id|string|
+|user-id|string|
 |name|string|
 |university|string|
 |research|string|
@@ -22,19 +22,24 @@
 |self-introduction|string|
 |birthday|date|
 
-### Invitation
+## Profile
+
++ **GET** `/profile/{user-id}`: Show user's profile.(この`user-id`はプロフィールを見たいユーザーの`user-id`)
+
+|params|type|description|
+|:--|:--- |:---|
+|user-id|string|APIを叩いているユーザーの`user-id`|
+
+## Invitation
 + **GET** `/invitation`: Get all posted invitation.
-
-|return|type|
-|:--|:--- |
-|invitations|Invitation[]|
-
-+ **POST** `/invitation/:invitation-id/apply`: Apply for invitation.
 
 |params|type|
 |:--|:--- |
 |user-id|string|
 
+|return|type|
+|:--|:--- |
+|invitations|Invitation[]|
 
 + **POST** `/invitation/create`: Post invitation.
 
@@ -46,4 +51,23 @@
 |place|string|
 |tag|string[]|
 
+### Application for invitation
+
++ **POST** `/invitation/:invitation-id/apply`: Apply for invitation.
+
+|params|type|
+|:--|:--- |
+|user-id|string|
+
++ **POST** `/invitation/{invitation-id}/{apply-id}/apply`: Approve application for my invitation.
+
+|params|type|
+|:--|:--- |
+|user-id|string|
+
++ **POST** `/invitation/{invitation-id}/{apply-id}/deny`: Deny application for my invitation.
+
+|params|type|
+|:--|:--- |
+|user-id|string|
 
