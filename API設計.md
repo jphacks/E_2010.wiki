@@ -20,7 +20,7 @@
   place: string,
   tag: string[],
   created-at: Date,
-  aplicants: Profile[]
+  applicants: Profile[]
 }
 ```
 
