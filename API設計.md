@@ -25,9 +25,15 @@
 ### Invitation
 + **GET** `/invitation`: Get all posted invitation.
 
+|return|type|
+|:--|:--- |
+|invitations|Invitation[]|
+
++ **POST** `/invitation/:invitation-id/apply`: Apply for invitation.
+
 |params|type|
 |:--|:--- |
-|||
+|user-id|string|
 
 
 + **POST** `/invitation/create`: Post invitation.
