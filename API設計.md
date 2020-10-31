@@ -51,7 +51,7 @@
 |place|string|
 |tag|string[]|
 
-### Application for invitation
+## Application for invitation
 
 + **POST** `/invitation/:invitation-id/apply`: Apply for invitation.
 
