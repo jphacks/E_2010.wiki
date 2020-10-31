@@ -1,3 +1,6 @@
 ## 機能用件と実装状況
 
 [Miroで管理](https://miro.com/app/board/o9J_kggRCMg=/)
+
+## アイディア出し・DB設計
+[Google Docs](https://docs.google.com/document/d/1FqLFI3gIoGRy53dLqWSYmTON-QbdAs4kdNUmEhNGVRc/edit#)
