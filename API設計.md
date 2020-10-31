@@ -8,6 +8,19 @@
   date: string,
   place: string,
   tag: string[],
+  created-at: Date
+}
+```
+
+## MyInvitation Model
+```
+{
+  id: string, // invitation-id
+  date: string,
+  place: string,
+  tag: string[],
+  created-at: Date,
+  aplicants: Profile[]
 }
 ```
 
