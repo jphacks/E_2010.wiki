@@ -13,4 +13,4 @@
 [Google Docs](https://docs.google.com/document/d/1FqLFI3gIoGRy53dLqWSYmTON-QbdAs4kdNUmEhNGVRc/edit#)
 
 ## API設計
-[Wiki](/wiki/API%E8%A8%AD%E8%A8%88)
+[Wiki](/jphacks/E_2010/wiki/API%E8%A8%AD%E8%A8%88)
