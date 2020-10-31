@@ -41,6 +41,16 @@
 |:--|:--- |
 |invitations|Invitation[]|
 
++ **GET** `/invitation/self`: Get all invitation I posted.
+
+|params|type|
+|:--|:--- |
+|user-id|string|
+
+|return|type|
+|:--|:--- |
+|invitations|MyInvitation[]|
+
 + **POST** `/invitation/create`: Post invitation.
 
 |params|type|
