@@ -1,3 +1,31 @@
+# Models
+
+## Invitation Model
+```
+{
+  id: string, // invitation-id
+  user: Profile, // user's profile
+  date: string,
+  place: string,
+  tag: string[],
+}
+```
+
+## Profile Model
+Public information about a user.
+
+```
+{
+  user-id: string,
+  university: string,
+  research: string,
+  sex: string,
+  position: string,
+  self-introduction: string
+}
+```
+
+
 # API設計
 
 ## Authentication
@@ -29,6 +57,10 @@
 |params|type|description|
 |:--|:--- |:---|
 |user-id|string|APIを叩いているユーザーの`user-id`|
+
+|return|type|
+|:--|:--- |
+|profile|Profile|
 
 ## Invitation
 + **GET** `/invitation`: Get all posted invitation.
