@@ -54,9 +54,9 @@ Public information about a user.
 ## Authentication
 |url|METHOD|params|return|description|
 |:---|:---|:---|:---|:---|
-|`/login` |GET|`{email: string, password: string}`|`{user-id: string}`|ログイン|
-|`/logout`|GET|`{email: string}`||ログアウト|
-|`/signup`|POST|`{email: string, password: string}`||登録|
+|`/login` |GET|`{email: string, password: string}`|`{user-id: string}`|login(mock)|
+|`/logout`|GET|`{email: string}`||logout(mock)|
+|`/signup`|POST|`{email: string, password: string}`||registeration|
 
 ## User
 + **POST** `/user/create`: User registration.
