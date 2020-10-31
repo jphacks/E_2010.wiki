@@ -1,3 +1,11 @@
+## 仕様技術
+||仕様技術・フレームワーク|
+|:----|:----|
+|フロント|TypeScript, React|
+|バック|Python, Django|
+|インフラ| |
+
+
 ## 機能用件と実装状況
 
 [Miroで管理](https://miro.com/app/board/o9J_kggRCMg=/)
