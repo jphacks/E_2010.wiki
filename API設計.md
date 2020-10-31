@@ -20,7 +20,17 @@
   place: string,
   tag: string[],
   created-at: Date,
-  applicants: Profile[]
+  applicants: Application[] // applications for this invitation
+}
+```
+
+## Application Model
+Corresponding to each applicants.
+
+```
+{
+  id: string, // application id
+  profile: Profile, // applicants's profile,
 }
 ```
 
