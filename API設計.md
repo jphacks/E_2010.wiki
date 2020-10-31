@@ -53,7 +53,7 @@
 
 ## Application for invitation
 
-+ **POST** `/invitation/:invitation-id/apply`: Apply for invitation.
++ **POST** `/invitation/{invitation-id}/apply`: Apply for invitation.
 
 |params|type|
 |:--|:--- |
