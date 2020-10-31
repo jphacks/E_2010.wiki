@@ -58,8 +58,8 @@ Public information about a user.
 |`/logout`|GET|`{email: string}`||logout(mock)|
 |`/signup`|POST|`{email: string, password: string}`||registeration|
 
-## User
-+ **POST** `/user/register`: User registration.
+## Profile
++ **POST** `/profile/register`: User registration.
 
 |params|type|
 |:--|:--- |
@@ -72,8 +72,6 @@ Public information about a user.
 |position|string|
 |self-introduction|string|
 |birthday|date|
-
-## Profile
 
 + **GET** `/profile/{user-id}`: Show user's profile.(この`user-id`はプロフィールを見たいユーザーの`user-id`)
 
