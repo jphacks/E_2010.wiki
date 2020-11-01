@@ -4,3 +4,4 @@
 ### MySQL
 - Django はデフォルトで SQLite なので、 `settings.py` を変更する。
 - https://qiita.com/SE_AmericanFootball/items/e222604943c500801746
+- https://docs.djangoproject.com/ja/3.1/intro/tutorial02/
