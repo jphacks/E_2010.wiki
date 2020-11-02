@@ -4,7 +4,7 @@
 ```
 {
   id: string, // invitation-id
-  user: Profile, // user's profile
+  user: User, // user's profile
   date: string,
   place: string,
   tag: string[],
@@ -30,24 +30,30 @@ Corresponding to each applicants.
 ```
 {
   id: string, // application id
-  profile: Profile, // applicants's profile,
+  profile: User, // applicants's profile,
 }
 ```
 
-## Profile Model
+## User Model
 Public information about a user.
 
 ```
 {
-  user-id: string,
+  id: string,
+  email: ,
+  name: ,
+  password: ,
   university: string,
   research: string,
-  sex: string,
+  gender: string,
+  age: ,
   position: string,
-  self-introduction: string
+  self-introduction: string,
+  birthday: ,
 }
 ```
 
+---
 
 # API設計
 
