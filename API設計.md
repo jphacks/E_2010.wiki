@@ -9,7 +9,7 @@
   place: string,
   tag: string[],
   created-at: Date,
-  status: "Default" | "Applied" | "Approved" | "Denied"
+  status: "Default" | "Applied" | "Approved" | "Denied" //application status
 }
 ```
 
