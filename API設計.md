@@ -1,3 +1,7 @@
+編集履歴
++ Invitation Modelにcontentが抜けていたので追加(11/3 22:16)
+---
+
 # Models
 
 ## Invitation Model
@@ -5,6 +9,7 @@
 {
   id: string, // invitation-id
   user: User, // user's profile
+   content: string,
   date: string,
   place: string,
   tag: string[],
