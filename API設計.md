@@ -8,7 +8,8 @@
   date: string,
   place: string,
   tag: string[],
-  created-at: Date
+  created-at: Date,
+  status: "Default" | "Applied" | "Approved" | "Denied"
 }
 ```
 
@@ -133,7 +134,7 @@ Public information about a user.
 |:--|:--- |
 |user-id|string|
 
-+ **POST** `/invitation/{invitation-id}/{apply-id}/apply`: Approve application for my invitation.
++ **POST** `/invitation/{invitation-id}/{apply-id}/approv|`: Approve application for my invitation.
 
 |params|type|
 |:--|:--- |
