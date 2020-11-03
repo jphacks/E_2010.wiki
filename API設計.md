@@ -41,9 +41,7 @@ Public information about a user.
 ```
 {
   id: string,
-  email: ,
   name: ,
-  password: ,
   university: string,
   research: string,
   gender: string,
