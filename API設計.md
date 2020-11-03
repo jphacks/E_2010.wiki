@@ -64,8 +64,14 @@ Public information about a user.
 |`/logout`|GET|`{email: string}`||logout(mock)|
 |`/signup`|POST|`{email: string, password: string}`||registeration|
 
-## Profile
-+ **POST** `/profile/register`: User registration.
+## User
+|URI|Method||
+|---|---|---|
+|/users|GET|ユーザ一覧取得|
+|/users/{id}|GET|ユーザ取得|
+|/users|POST|ユーザ作成|
+|/users/{id}|DELETE|ユーザ削除|
+|/users/{id}|PUT|ユーザ情報変更|
 
 |params|type|
 |:--|:--- |
@@ -79,7 +85,6 @@ Public information about a user.
 |self-introduction|string|
 |birthday|date|
 
-+ **GET** `/profile/{user-id}`: Show user's profile.(この`user-id`はプロフィールを見たいユーザーの`user-id`)
 
 |params|type|description|
 |:--|:--- |:---|
@@ -139,4 +144,3 @@ Public information about a user.
 |params|type|
 |:--|:--- |
 |user-id|string|
-
