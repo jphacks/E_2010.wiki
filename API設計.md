@@ -96,7 +96,13 @@ Public information about a user.
 |profile|Profile|
 
 ## Invitation
-+ **GET** `/invitation`: Get all posted invitation.
+|URI|Method||
+|---|---|---|
+|/invitations|GET|募集一覧取得|
+|/invitations/{id}|GET|募集取得|
+|/invitations|POST|募集作成|
+|/invitations/{id}|DELETE|募集削除|
+|/invitations/{id}|PUT|募集情報変更|
 
 |params|type|
 |:--|:--- |
