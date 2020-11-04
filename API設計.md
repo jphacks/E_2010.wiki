@@ -9,7 +9,7 @@
 {
   id: string, // invitation-id
   user: User, // user's profile
-   content: string,
+  content: string,
   date: string,
   place: string,
   tag: string[],
@@ -22,6 +22,7 @@
 ```
 {
   id: string, // invitation-id
+  content: string,
   date: string,
   place: string,
   tag: string[],
