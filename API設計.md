@@ -9,12 +9,13 @@
 ```
 {
   id: string, // invitation-id
-  user: User, // user's profile
+  user_profile: UserProfile, // user's profile
+  title: string,
   content: string,
-  date: string,
+  date: date,
   place: string,
-  tag: string[],
-  created-at: Date,
+  tag: [string?, string?, string?],
+  created-at: date,
   status: "Default" | "Applied" | "Approved" | "Denied" //application status
 }
 ```
@@ -23,22 +24,13 @@
 ```
 {
   id: string, // invitation-id
+  title: string,
   content: string,
-  date: string,
+  date: date,
   place: string,
-  tag: string[],
+  tag: [string?, string?, string?],
   created-at: Date,
-  applicants: Application[] // applications for this invitation
-}
-```
-
-## Application Model
-Corresponding to each applicants.
-
-```
-{
-  id: string, // application id
-  profile: User, // applicants's profile,
+  applicants: UserProfile[] // applications for this invitation
 }
 ```
 
@@ -47,15 +39,27 @@ Public information about a user.
 
 ```
 {
-  id: string,
-  name: ,
+  id: string, 
+  email: string,
+  password: string,
+  profile: Profile,
+}
+```
+
+## User Profile
+
+```
+{
+  id: string, // user id
+  name: string,
   university: string,
   research: string,
   gender: string,
-  age: ,
+  age: int,
   position: string,
   self-introduction: string,
-  birthday: ,
+  birthday: date,
+
 }
 ```
 
@@ -66,9 +70,9 @@ Public information about a user.
 ## Authentication
 |url|METHOD|params|return|description|
 |:---|:---|:---|:---|:---|
-|`/login` |GET|`{email: string, password: string}`|`{user-id: string}`|login(mock)|
+|`/login` |GET|`{email: string, password: string}`|User Model|login(mock)|
 |`/logout`|GET|`{email: string}`||logout(mock)|
-|`/signup`|POST|`{email: string, password: string}`||registeration|
+|`/signup`|POST|`{email: string, password: string}`|User Model|registeration|
 
 ## User
 |URI|Method||
@@ -109,6 +113,7 @@ Public information about a user.
 |/invitations/{id}|DELETE|募集削除|
 |/invitations/{id}|PUT|募集情報変更|
 
++ **GET** `/invitation`
 |params|type|
 |:--|:--- |
 |user-id|string|
