@@ -47,7 +47,7 @@ Public information about a user.
 }
 ```
 
-## User Profile
+## UserProfile Model
 
 ```
 {
@@ -60,10 +60,21 @@ Public information about a user.
   position: string,
   self-introduction: string,
   birthday: date,
-
 }
 ```
 
+---
+
+# フロント的に実装して欲しいAPI一覧
+※ 全てのAPIリクエストのbodyに、`user_id`を加えて送ります
+
+- [ ] Invitation一覧を取得する（レスポンスは`Invitation[]`）
+- [ ] Invitationを作成する（リクエストで`title` `content` `date` `place` `tag`を送ります（tagは要素数3以下の文字列の配列））
+- [ ] 自分が作ったInvitation一覧を取得する（レスポンスは`MyInvitation[]`）
+- [ ] Invitationに応募するAPI（リクエストはinvitationのIDを送ります）
+- [ ] （自分が作った）Invitationに応募してきた人を承認するAPI（リクエストはinvitationIdと、（応募してきた人の）userIdを送ります）
+- [ ] （自分が作った）Invitationに応募してきた人を拒否するAPI（リクエストはinvitationIdと、（応募してきた人の）userIdを送ります）
+- [ ] ユーザー情報を登録する/signUp（仕様はお任せします）
 ---
 
 # API設計
