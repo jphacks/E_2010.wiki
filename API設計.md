@@ -1,4 +1,5 @@
 編集履歴
++ Application for invitationでapply-id → applicant-id に文言修正
 + Modelを修正（11/4 23:10） by yuta-ike
 + MyInvitation Modelにcontentが抜けていたので追加(11/4 21:50) by yuta-ike
 + Invitation Modelにcontentが抜けていたので追加(11/3 22:16) by yuta-ike
@@ -162,13 +163,13 @@ Public information about a user.
 |:--|:--- |
 |user-id|string|
 
-+ **POST** `/invitation/{invitation-id}/{apply-id}/approv|`: Approve application for my invitation.
++ **POST** `/invitation/{invitation-id}/{applicant-id}/approv|`: Approve application for my invitation. 
 
 |params|type|
 |:--|:--- |
 |user-id|string|
 
-+ **POST** `/invitation/{invitation-id}/{apply-id}/deny`: Deny application for my invitation.
++ **POST** `/invitation/{invitation-id}/{applicant-id}/deny`: Deny application for my invitation.
 
 |params|type|
 |:--|:--- |
