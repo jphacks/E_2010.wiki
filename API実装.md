@@ -24,4 +24,5 @@
 |応募する|POST|/api/invitations/1/apply/|invitations の方が良いと思う|
 |応募キャンセル|PUT|/api/invitations/1/cancel/|applications の方が良い？|
 |承認する|PUT|/api/invitations/1/accept/|applications の方が良い？|
+|拒否する|PUT|/api/applications/1/deny/||
 
