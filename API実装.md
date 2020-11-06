@@ -25,6 +25,7 @@
 |応募キャンセル|PUT|/api/applications/{inv_id}/cancel/|同じ invitation の応募者が 0 人なら status=seeking にします|
 |承認する|PUT|/api/applications/{inv_id}/accept/|承認されたとき他の application は削除する？|
 |拒否する|PUT|/api/applications/{app_id}/deny/||
+|email から ユーザID|GET|/api/users/?email={email}||
 
 - ※ Request は全て `application/json`
 
@@ -207,4 +208,27 @@ applicant_id required
 - Response
 ```
 "denied!"
+```
+
+### email から ユーザID: `GET /api/users/?email={email}`
+- Request
+```
+なし
+```
+- Response
+```
+[
+  {
+    "id": 2,
+    "email": "{email}",
+    "name": "ayada",
+    "university": "kobe",
+    "research": "lan",
+    "gender": "male",
+    "age": 22,
+    "position": "院生",
+    "self_introduction": "hello",
+    "birthday": "2020-11-09"
+  }
+]
 ```
