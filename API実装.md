@@ -20,6 +20,7 @@
 |募集登録|POST|/api/invitations/||
 |募集更新|PUT|/api/invitations/1/||
 |募集削除|DELETE|/api/invitations/1/delete/|募集に紐づけられた applications も削除します|
-|応募する|POST|/api/invitations/1/apply/||
-|応募キャンセル|PUT|/api/||
-|承認する|PUT|/api/invitations/||
+|応募する|POST|/api/invitations/1/apply/|invitations の方が良いと思う|
+|応募キャンセル|PUT|/api/invitations/1/cancel/|applications の方が良い？|
+|承認する|PUT|/api/invitations/1/accept/|applications の方が良い？|
+
