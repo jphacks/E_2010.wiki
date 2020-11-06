@@ -8,3 +8,9 @@
 
 を記載してください
 
+
+## 画面と API URL の関係
+
+|画面|method|URL|
+|---|---|---|
+|一覧|GET|/api/invitations/|
