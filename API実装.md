@@ -11,6 +11,14 @@
 
 ## 画面と API URL の関係
 
-|画面|method|URL|
-|---|---|---|
-|一覧|GET|/api/invitations/|
+|画面|method|URL|備考|
+|---|---|---|---|
+|一覧|GET|/api/invitations/||
+|応募済み|GET|/api/applications/?applicant=1&status=applied/||
+|自分の投稿|GET|/api/invitations/?author=1/||
+|成立済み|GET|/api/applications/||
+|募集登録|POST|/api/invitations/||
+|募集更新|PUT|/api/invitations/1/||
+|募集削除|DELETE|/api/invitations/1/delete/|募集に紐づけられた applications も削除します|
+|応募する|POST|/api/invitations/1/apply/||
+|応募キャンセル|PUT|/api/
