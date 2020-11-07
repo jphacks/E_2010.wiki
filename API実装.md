@@ -180,7 +180,7 @@ user_id required
 ```
 "applied!"
 ```
-### 応募キャンセル: `PUT /api/invitations/{inv_id}/cancel/`
+### 応募キャンセル: `PUT /api/applications/{inv_id}/cancel/`
 - Request
 ```
 なし
