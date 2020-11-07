@@ -22,8 +22,8 @@
 |募集更新|PUT|/api/invitations/{inv_id}/||
 |募集削除|DELETE|/api/invitations/{inv_id}/delete/|募集に紐づけられた applications も削除します|
 |応募する|POST|/api/invitations/{inv_id}/apply/|invitations の方が良いと思う|
-|応募キャンセル|PUT|/api/applications/{inv_id}/cancel/|同じ invitation の応募者が 0 人なら status=seeking にします|
-|承認する|PUT|/api/applications/{inv_id}/accept/|承認されたとき他の application は削除する？|
+|応募キャンセル|PUT|/api/applications/{app_id}/cancel/|同じ invitation の応募者が 0 人なら status=seeking にします|
+|承認する|PUT|/api/applications/{app_id}/accept/|承認されたとき他の application は削除する？|
 |拒否する|PUT|/api/applications/{app_id}/deny/||
 |email から ユーザID|GET|/api/users/?email={email}||
 
@@ -180,7 +180,7 @@ user_id required
 ```
 "applied!"
 ```
-### 応募キャンセル: `PUT /api/applications/{inv_id}/cancel/`
+### 応募キャンセル: `PUT /api/applications/{app_id}/cancel/`
 - Request
 ```
 なし
@@ -190,7 +190,7 @@ user_id required
 "canceled!"
 ```
 
-### 承認する: `PUT /api/applications/{inv_id}/accept/`
+### 承認する: `PUT /api/applications/{app_id}/accept/`
 - Request
 ```
 applicant_id required
